@@ -4,7 +4,7 @@ Software Engineer focused on Computer Vision, Machine Learning, XR/VR Systems, a
 
 I enjoy building intelligent systems that combine software engineering, AI, and interactive experiences — from computer vision pipelines and medical imaging projects to VR simulations and mobile applications.
 
-Currently pursuing an M.S. in Computer Vision while building projects involving:
+Earned an M.S. in Computer Vision from the University of Central Florida. Projects include:
 - Vision Transformers (ViTs)
 - Medical image segmentation
 - Generative AI workflows
